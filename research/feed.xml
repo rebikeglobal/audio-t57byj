@@ -2,6 +2,17 @@
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
   <channel>
     <item>
+      <title>CMM × Plastic CTM｜記得更久，就算持續學習嗎？</title>
+      <description>合讀 Sakana AI 的 Continuous Memory Machines 與 Plastic CTM：短期視窗、可重寫記憶與快權重分別怎麼運作？用排序、快權重消融與 Sequential Split-MNIST，區分序列內記憶、回合內適應與跨回合抗遺忘。</description>
+      <itunes:summary>合讀 Sakana AI 的 Continuous Memory Machines 與 Plastic CTM：短期視窗、可重寫記憶與快權重分別怎麼運作？用排序、快權重消融與 Sequential Split-MNIST，區分序列內記憶、回合內適應與跨回合抗遺忘。</itunes:summary>
+      <enclosure url="https://rebikeglobal.github.io/audio-t57byj/research/episodes/2026-11-30-continuous-memory-and-plastic-ctm.mp3" length="6884012" type="audio/mpeg" />
+      <guid isPermaLink="false">42e60fb3-70b3-5363-8807-10ce69183b2a</guid>
+      <pubDate>Mon, 30 Nov 2026 22:28:44 +0800</pubDate>
+      <itunes:duration>0:14:20</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>模型忘了，還是答不出來？持續學習的三種評估介面</title>
       <description>語言模型答錯舊題，究竟是內部特徵變了，還是輸出頭讀不出來？用一個四點算例拆開部署表現、監督式探針與主幹可分性，再看只微調輸出頭能補回多少，以及為什麼前向增益不等於學習速度。</description>
       <itunes:summary>語言模型答錯舊題，究竟是內部特徵變了，還是輸出頭讀不出來？用一個四點算例拆開部署表現、監督式探針與主幹可分性，再看只微調輸出頭能補回多少，以及為什麼前向增益不等於學習速度。</itunes:summary>
