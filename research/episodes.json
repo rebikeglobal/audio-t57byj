@@ -558,5 +558,12 @@
     "description": "合讀 Sakana AI 的 Continuous Memory Machines 與 Plastic CTM：短期視窗、可重寫記憶與快權重分別怎麼運作？用排序、快權重消融與 Sequential Split-MNIST，區分序列內記憶、回合內適應與跨回合抗遺忘。",
     "date": "2026-11-30T22:28:44+08:00",
     "guid": "42e60fb3-70b3-5363-8807-10ce69183b2a"
+  },
+  {
+    "file": "2026-12-01-il2-structure-to-function.mp3",
+    "title": "IL-2：蛋白接上了，細胞就會有反應嗎？",
+    "description": "用白介素二和它的受體分清三種證據：複合體結構、蛋白質結合與細胞訊號。一起讀懂 pSTAT5、EC50 和 AlphaFold 的界面信心，最後用三題自測練習判讀。",
+    "date": "2026-12-01T09:41:18+08:00",
+    "guid": "808948ae-6cf6-5d25-89cc-74b387ed02e2"
   }
 ]

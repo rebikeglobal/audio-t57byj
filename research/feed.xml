@@ -2,6 +2,17 @@
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
   <channel>
     <item>
+      <title>IL-2：蛋白接上了，細胞就會有反應嗎？</title>
+      <description>用白介素二和它的受體分清三種證據：複合體結構、蛋白質結合與細胞訊號。一起讀懂 pSTAT5、EC50 和 AlphaFold 的界面信心，最後用三題自測練習判讀。</description>
+      <itunes:summary>用白介素二和它的受體分清三種證據：複合體結構、蛋白質結合與細胞訊號。一起讀懂 pSTAT5、EC50 和 AlphaFold 的界面信心，最後用三題自測練習判讀。</itunes:summary>
+      <enclosure url="https://rebikeglobal.github.io/audio-t57byj/research/episodes/2026-12-01-il2-structure-to-function.mp3" length="5580332" type="audio/mpeg" />
+      <guid isPermaLink="false">808948ae-6cf6-5d25-89cc-74b387ed02e2</guid>
+      <pubDate>Tue, 01 Dec 2026 09:41:18 +0800</pubDate>
+      <itunes:duration>0:11:37</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>CMM × Plastic CTM｜記得更久，就算持續學習嗎？</title>
       <description>合讀 Sakana AI 的 Continuous Memory Machines 與 Plastic CTM：短期視窗、可重寫記憶與快權重分別怎麼運作？用排序、快權重消融與 Sequential Split-MNIST，區分序列內記憶、回合內適應與跨回合抗遺忘。</description>
       <itunes:summary>合讀 Sakana AI 的 Continuous Memory Machines 與 Plastic CTM：短期視窗、可重寫記憶與快權重分別怎麼運作？用排序、快權重消融與 Sequential Split-MNIST，區分序列內記憶、回合內適應與跨回合抗遺忘。</itunes:summary>
