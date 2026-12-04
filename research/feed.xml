@@ -2,6 +2,17 @@
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
   <channel>
     <item>
+      <title>單細胞擾動預測：擴散模型怎麼從雜訊生成細胞反應？</title>
+      <description>從單細胞 RNA 定序、擾動與對照開始，拆解擴散模型的加噪、去噪與潛在表示，再讀 PerturbLDM 的實際評測：整體基因表現像，不等於預測對了刺激效應。</description>
+      <itunes:summary>從單細胞 RNA 定序、擾動與對照開始，拆解擴散模型的加噪、去噪與潛在表示，再讀 PerturbLDM 的實際評測：整體基因表現像，不等於預測對了刺激效應。</itunes:summary>
+      <enclosure url="https://rebikeglobal.github.io/audio-t57byj/research/episodes/2026-12-04-single-cell-diffusion-perturbldm.mp3" length="6572588" type="audio/mpeg"/>
+      <guid isPermaLink="false">ded8faae-0ab0-5451-9c36-cee86babfa51</guid>
+      <pubDate>Fri, 04 Dec 2026 23:09:55 +0800</pubDate>
+      <itunes:duration>0:13:41</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>NOTEARS｜電腦怎麼從資料學出一張無環圖？</title>
       <description>從一張觀察資料表出發，用三節點的例子看懂 NOTEARS 如何把無環寫成可微分的限制、怎麼訓練，以及為什麼擬合資料不等於驗證因果方向。</description>
       <itunes:summary>從一張觀察資料表出發，用三節點的例子看懂 NOTEARS 如何把無環寫成可微分的限制、怎麼訓練，以及為什麼擬合資料不等於驗證因果方向。</itunes:summary>
