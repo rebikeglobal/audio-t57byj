@@ -2,6 +2,17 @@
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
   <channel>
     <item>
+      <title>NOTEARS｜電腦怎麼從資料學出一張無環圖？</title>
+      <description>從一張觀察資料表出發，用三節點的例子看懂 NOTEARS 如何把無環寫成可微分的限制、怎麼訓練，以及為什麼擬合資料不等於驗證因果方向。</description>
+      <itunes:summary>從一張觀察資料表出發，用三節點的例子看懂 NOTEARS 如何把無環寫成可微分的限制、怎麼訓練，以及為什麼擬合資料不等於驗證因果方向。</itunes:summary>
+      <enclosure url="https://rebikeglobal.github.io/audio-t57byj/research/episodes/2026-12-04-notears.mp3" length="6425132" type="audio/mpeg"/>
+      <guid isPermaLink="false">e4883b36-cd72-5634-ae8a-12e42ba99081</guid>
+      <pubDate>Fri, 04 Dec 2026 16:07:13 +0800</pubDate>
+      <itunes:duration>0:13:23</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>IL-2：蛋白接上了，細胞就會有反應嗎？</title>
       <description>用白介素二和它的受體分清三種證據：複合體結構、蛋白質結合與細胞訊號。一起讀懂 pSTAT5、EC50 和 AlphaFold 的界面信心，最後用三題自測練習判讀。</description>
       <itunes:summary>用白介素二和它的受體分清三種證據：複合體結構、蛋白質結合與細胞訊號。一起讀懂 pSTAT5、EC50 和 AlphaFold 的界面信心，最後用三題自測練習判讀。</itunes:summary>
