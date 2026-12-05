@@ -2,6 +2,17 @@
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
   <channel>
     <item>
+      <title>WISES｜機器人學了新動作，舊技能為什麼叫不回來？</title>
+      <description>機器人學了新任務，舊技能究竟被改寫，還是被叫錯？從世界動作模型的模組交換、凍結預測器和雙階段路由，分清訓練監督、閉環成功率與抗遺忘。</description>
+      <itunes:summary>機器人學了新任務，舊技能究竟被改寫，還是被叫錯？從世界動作模型的模組交換、凍結預測器和雙階段路由，分清訓練監督、閉環成功率與抗遺忘。</itunes:summary>
+      <enclosure url="https://rebikeglobal.github.io/audio-t57byj/research/episodes/2026-12-05-radar-wises-world-action.mp3" length="7180076" type="audio/mpeg"/>
+      <guid isPermaLink="false">825e38fc-e2be-5e85-b270-4e93df25843f</guid>
+      <pubDate>Sat, 05 Dec 2026 09:28:25 +0800</pubDate>
+      <itunes:duration>0:14:57</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>單細胞擾動預測：擴散模型怎麼從雜訊生成細胞反應？</title>
       <description>從單細胞 RNA 定序、擾動與對照開始，拆解擴散模型的加噪、去噪與潛在表示，再讀 PerturbLDM 的實際評測：整體基因表現像，不等於預測對了刺激效應。</description>
       <itunes:summary>從單細胞 RNA 定序、擾動與對照開始，拆解擴散模型的加噪、去噪與潛在表示，再讀 PerturbLDM 的實際評測：整體基因表現像，不等於預測對了刺激效應。</itunes:summary>
