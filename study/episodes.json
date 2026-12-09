@@ -348,5 +348,19 @@
     "description": "用離子濃度差解釋靜止膜電位，追蹤動作電位的升降，再弄懂跳躍式傳導。前半中文、後半英文，各有三題概念自測。",
     "date": "2026-11-25T12:50:25+08:00",
     "guid": "d4b2efd8-5afd-4987-b1c9-ddbafe315eb8"
+  },
+  {
+    "file": "2026-12-09-biochem-midterm-3-review-supplement-en.mp3",
+    "title": "生化期中三補充｜Restriction Maps, DNA Structure and Repair（English）",
+    "description": "English study supplement for Chapters 10, 11 and 28. Work through an original restriction-map example, then review sequencing, topology, eukaryotic replication, telomeres and repair.",
+    "date": "2026-12-09T13:23:57+08:00",
+    "guid": "a51f20a1-5ec2-405a-83c0-92c1003b00d2"
+  },
+  {
+    "file": "2026-12-09-biochem-midterm-3-review-supplement-zh.mp3",
+    "title": "生化期中三補充｜限制圖譜、核酸結構與 DNA 修復（中文）",
+    "description": "Ch. 10、11、28 補充。用原創限制圖譜練習開場，接著複習定序、超螺旋、真核複製、端粒與修復。",
+    "date": "2026-12-09T13:23:58+08:00",
+    "guid": "1763fc05-27e6-4805-b066-a16253409c37"
   }
 ]
