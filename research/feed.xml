@@ -2,6 +2,17 @@
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
   <channel>
     <item>
+      <title>兩個模型都同意，算驗證嗎？從蛋白質結構到實測</title>
+      <description>以公開的白介素二受體結構為例，分清模型一致、已知結構對照和獨立實驗；練習讀多鏈預測、拆解熱穩定性與細胞訊號，最後用一張表設計可驗證的評測。</description>
+      <itunes:summary>以公開的白介素二受體結構為例，分清模型一致、已知結構對照和獨立實驗；練習讀多鏈預測、拆解熱穩定性與細胞訊號，最後用一張表設計可驗證的評測。</itunes:summary>
+      <enclosure url="https://rebikeglobal.github.io/audio-t57byj/research/episodes/2026-12-10-protein-structure-evidence.mp3" length="4463468" type="audio/mpeg" />
+      <guid isPermaLink="false">42ca673e-5201-5f8b-b286-efea45614fdd</guid>
+      <pubDate>Thu, 10 Dec 2026 19:26:55 +0800</pubDate>
+      <itunes:duration>0:09:18</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>WISES｜機器人學了新動作，舊技能為什麼叫不回來？</title>
       <description>機器人學了新任務，舊技能究竟被改寫，還是被叫錯？從世界動作模型的模組交換、凍結預測器和雙階段路由，分清訓練監督、閉環成功率與抗遺忘。</description>
       <itunes:summary>機器人學了新任務，舊技能究竟被改寫，還是被叫錯？從世界動作模型的模組交換、凍結預測器和雙階段路由，分清訓練監督、閉環成功率與抗遺忘。</itunes:summary>
