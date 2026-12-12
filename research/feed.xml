@@ -2,6 +2,17 @@
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
   <channel>
     <item>
+      <title>Shampoo｜優化器記得什麼，為什麼會影響遺忘？</title>
+      <description>一篇持續學習預印本如何拆開 Shampoo 的方向與步長，測試優化器狀態能否在學新任務時保住舊能力？從兩格算例、任務增量考法與兩組關鍵消融讀起。</description>
+      <itunes:summary>一篇持續學習預印本如何拆開 Shampoo 的方向與步長，測試優化器狀態能否在學新任務時保住舊能力？從兩格算例、任務增量考法與兩組關鍵消融讀起。</itunes:summary>
+      <enclosure url="https://rebikeglobal.github.io/audio-t57byj/research/episodes/2026-12-12-radar-optimizer-state-shampoo.mp3" length="6184556" type="audio/mpeg"/>
+      <guid isPermaLink="false">ab648f82-f5a3-5b84-a84e-34c4e69d646d</guid>
+      <pubDate>Sat, 12 Dec 2026 09:19:13 +0800</pubDate>
+      <itunes:duration>0:12:53</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>兩個模型都同意，算驗證嗎？從蛋白質結構到實測</title>
       <description>以公開的白介素二受體結構為例，分清模型一致、已知結構對照和獨立實驗；練習讀多鏈預測、拆解熱穩定性與細胞訊號，最後用一張表設計可驗證的評測。</description>
       <itunes:summary>以公開的白介素二受體結構為例，分清模型一致、已知結構對照和獨立實驗；練習讀多鏈預測、拆解熱穩定性與細胞訊號，最後用一張表設計可驗證的評測。</itunes:summary>
