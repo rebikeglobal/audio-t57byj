@@ -1,0 +1,65 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+  <channel>
+    <title>AI 讀蛋白質</title>
+    <link>https://rebikeglobal.github.io/audio-t57byj/protein/feed.xml</link>
+    <atom:link href="https://rebikeglobal.github.io/audio-t57byj/protein/feed.xml" rel="self" type="application/rss+xml" />
+    <description>從序列讀到結構，從細胞反應回頭檢查預測。四堂入門聽讀課，每集用一個圖表問題和三題自測，練習分辨模型估計與實驗證據。</description>
+    <language>zh-TW</language>
+    <itunes:author>AI 讀蛋白質</itunes:author>
+    <itunes:image href="https://rebikeglobal.github.io/audio-t57byj/protein/cover-v1.png" />
+    <itunes:category text="Education" />
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>serial</itunes:type>
+    <itunes:block>Yes</itunes:block>
+    <lastBuildDate>Fri, 18 Dec 2026 17:53:33 +0800</lastBuildDate>
+    <item>
+      <title>04｜兩張電顯圖，一張黏附表：哪個數字能回答問題？</title>
+      <description>同一個整合素遇到兩種配體。分辨影像、密度圖和原子模型，再用表中的兩筆資料讀懂抑制濃度。</description>
+      <itunes:summary>同一個整合素遇到兩種配體。分辨影像、密度圖和原子模型，再用表中的兩筆資料讀懂抑制濃度。</itunes:summary>
+      <enclosure url="https://rebikeglobal.github.io/audio-t57byj/protein/episodes/2026-12-18-04-adhesion.mp3" length="3797996" type="audio/mpeg" />
+      <guid isPermaLink="false">202abb12-e9ae-5cc9-97d1-7510b89b47aa</guid>
+      <pubDate>Fri, 18 Dec 2026 17:53:33 +0800</pubDate>
+      <itunes:duration>0:07:55</itunes:duration>
+      <itunes:episode>4</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>03｜預測變弱，細胞訊號卻變強？讀懂兩組反應曲線</title>
+      <description>從小鼠的意外結果讀到人類細胞資料，分辨產量、受體作用的估計和細胞裡實際量到的訊號。</description>
+      <itunes:summary>從小鼠的意外結果讀到人類細胞資料，分辨產量、受體作用的估計和細胞裡實際量到的訊號。</itunes:summary>
+      <enclosure url="https://rebikeglobal.github.io/audio-t57byj/protein/episodes/2026-12-18-03-curves.mp3" length="3542828" type="audio/mpeg" />
+      <guid isPermaLink="false">6c915553-5938-5072-8478-bf327716e3d9</guid>
+      <pubDate>Fri, 18 Dec 2026 17:53:32 +0800</pubDate>
+      <itunes:duration>0:07:23</itunes:duration>
+      <itunes:episode>3</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>02｜同一句免疫訊號，誰先聽見？</title>
+      <description>跟著一篇免疫學綜述，從細胞表面的受體組合，讀到一張四鏈結構圖的來源與限制。</description>
+      <itunes:summary>跟著一篇免疫學綜述，從細胞表面的受體組合，讀到一張四鏈結構圖的來源與限制。</itunes:summary>
+      <enclosure url="https://rebikeglobal.github.io/audio-t57byj/protein/episodes/2026-12-18-02-receptors.mp3" length="3462764" type="audio/mpeg" />
+      <guid isPermaLink="false">fd5a324d-43f0-51c6-93ef-29e185572823</guid>
+      <pubDate>Fri, 18 Dec 2026 17:53:31 +0800</pubDate>
+      <itunes:duration>0:07:13</itunes:duration>
+      <itunes:episode>2</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>01｜把一串字母摺成一張地圖</title>
+      <description>從兩段各自準確、相對方向卻不確定的結構，聽懂 AlphaFold 和 RoseTTAFold 如何表示蛋白質。</description>
+      <itunes:summary>從兩段各自準確、相對方向卻不確定的結構，聽懂 AlphaFold 和 RoseTTAFold 如何表示蛋白質。</itunes:summary>
+      <enclosure url="https://rebikeglobal.github.io/audio-t57byj/protein/episodes/2026-12-18-01-map.mp3" length="3413612" type="audio/mpeg" />
+      <guid isPermaLink="false">fef4316e-3104-5fbe-9197-9ee3001493e2</guid>
+      <pubDate>Fri, 18 Dec 2026 17:53:30 +0800</pubDate>
+      <itunes:duration>0:07:07</itunes:duration>
+      <itunes:episode>1</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+  </channel>
+</rss>
