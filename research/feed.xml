@@ -14,6 +14,17 @@
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>CMP｜不重播舊照片，多看幾眼新照片有用嗎？</title>
+      <description>從線上自監督影像學習的 CMP 論文出發，拆開多裁切、重播、線性探針與訓練成本，理解分數提高能說明什麼、不能證明什麼。</description>
+      <itunes:summary>從線上自監督影像學習的 CMP 論文出發，拆開多裁切、重播、線性探針與訓練成本，理解分數提高能說明什麼、不能證明什麼。</itunes:summary>
+      <enclosure url="https://rebikeglobal.github.io/audio-t57byj/research/episodes/2026-12-19-radar-cmp-views-not-replay.mp3" length="6466604" type="audio/mpeg"/>
+      <guid isPermaLink="false">3305f845-c249-5abd-87f1-3674e86354e3</guid>
+      <pubDate>Sat, 19 Dec 2026 09:14:03 +0800</pubDate>
+      <itunes:duration>0:13:28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>學會新動作，大腦怎麼留住舊本事？</title>
       <description>小鼠練會抓食物，樹突棘的總密度卻回到起點。合讀三篇 Nature 研究，從追蹤新連線、分支鈣尖峰，到用轉桿和平衡木測試哪些突觸改變影響動作。最後，把同樣的問題帶回人工神經網路。</description>
       <itunes:summary>小鼠練會抓食物，樹突棘的總密度卻回到起點。合讀三篇 Nature 研究，從追蹤新連線、分支鈣尖峰，到用轉桿和平衡木測試哪些突觸改變影響動作。最後，把同樣的問題帶回人工神經網路。</itunes:summary>
