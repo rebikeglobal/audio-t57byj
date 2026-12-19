@@ -14,6 +14,17 @@
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>EISep｜讓神經元學會興奮或抑制，為什麼可能比較不容易忘？</title>
+      <description>讀 Wang 等人的 NeurIPS 2026 論文。用兩盞燈拆解循環神經網路如何學習興奮／抑制符號，再對照四任務持續學習、固定符號消融、權重稀疏與模組化，分清哪些是實測結果，哪些還是原因假說。</description>
+      <itunes:summary>讀 Wang 等人的 NeurIPS 2026 論文。用兩盞燈拆解循環神經網路如何學習興奮／抑制符號，再對照四任務持續學習、固定符號消融、權重稀疏與模組化，分清哪些是實測結果，哪些還是原因假說。</itunes:summary>
+      <enclosure url="https://rebikeglobal.github.io/audio-t57byj/research/episodes/2026-12-19-dale-principle-eisep.mp3" length="6992492" type="audio/mpeg"/>
+      <guid isPermaLink="false">17deff8d-faf6-5b73-82aa-362385870535</guid>
+      <pubDate>Sat, 19 Dec 2026 13:21:13 +0800</pubDate>
+      <itunes:duration>0:14:34</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>CMP｜不重播舊照片，多看幾眼新照片有用嗎？</title>
       <description>從線上自監督影像學習的 CMP 論文出發，拆開多裁切、重播、線性探針與訓練成本，理解分數提高能說明什麼、不能證明什麼。</description>
       <itunes:summary>從線上自監督影像學習的 CMP 論文出發，拆開多裁切、重播、線性探針與訓練成本，理解分數提高能說明什麼、不能證明什麼。</itunes:summary>
