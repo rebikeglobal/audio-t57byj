@@ -14,6 +14,72 @@
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>生化 Ch. 31｜蛋白質的一生：折疊、運送與回收</title>
+      <description>從伴護蛋白到膜運送與降解。</description>
+      <itunes:summary>從伴護蛋白到膜運送與降解。</itunes:summary>
+      <enclosure url="https://rebikeglobal.github.io/audio-t57byj/study/episodes/biochem-life-ch31-zh.mp3" length="2275244" type="audio/mpeg"/>
+      <guid isPermaLink="false">0976334d-309f-4344-9038-94b31e48fa0a</guid>
+      <pubDate>Sun, 20 Dec 2026 09:02:49 +0800</pubDate>
+      <itunes:duration>0:04:44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Biochemistry 31 · Protein life: folding, transport and disposal</title>
+      <description>From chaperones to membrane transport and degradation.</description>
+      <itunes:summary>From chaperones to membrane transport and degradation.</itunes:summary>
+      <enclosure url="https://rebikeglobal.github.io/audio-t57byj/study/episodes/biochem-life-ch31-en.mp3" length="2041388" type="audio/mpeg"/>
+      <guid isPermaLink="false">79867c7a-1506-4865-8cd5-c0a85c4e7999</guid>
+      <pubDate>Sun, 20 Dec 2026 09:02:44 +0800</pubDate>
+      <itunes:duration>0:04:15</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>生化 Ch. 30｜轉譯：地址對了，貨物也對嗎？</title>
+      <description>從裝載與擺動配對到核糖體移位。</description>
+      <itunes:summary>從裝載與擺動配對到核糖體移位。</itunes:summary>
+      <enclosure url="https://rebikeglobal.github.io/audio-t57byj/study/episodes/biochem-life-ch30-zh.mp3" length="2214572" type="audio/mpeg"/>
+      <guid isPermaLink="false">9b239d4d-a1ba-4aa1-b9b7-35c6c593e47d</guid>
+      <pubDate>Sun, 20 Dec 2026 09:02:39 +0800</pubDate>
+      <itunes:duration>0:04:37</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Biochemistry 30 · Translation: Right address, wrong cargo?</title>
+      <description>From charging and wobble to ribosome movement.</description>
+      <itunes:summary>From charging and wobble to ribosome movement.</itunes:summary>
+      <enclosure url="https://rebikeglobal.github.io/audio-t57byj/study/episodes/biochem-life-ch30-en.mp3" length="2006060" type="audio/mpeg"/>
+      <guid isPermaLink="false">37e3c593-88bc-4906-bd4f-36ffe45f6da1</guid>
+      <pubDate>Sun, 20 Dec 2026 09:02:34 +0800</pubDate>
+      <itunes:duration>0:04:11</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>生化 Ch. 29｜轉錄：誰讓基因開口？</title>
+      <description>方向、足跡法、操縱組與剪接。</description>
+      <itunes:summary>方向、足跡法、操縱組與剪接。</itunes:summary>
+      <enclosure url="https://rebikeglobal.github.io/audio-t57byj/study/episodes/biochem-life-ch29-zh.mp3" length="2370668" type="audio/mpeg"/>
+      <guid isPermaLink="false">e72c9807-cf09-4fc9-95b1-e32b15e46689</guid>
+      <pubDate>Sun, 20 Dec 2026 09:02:29 +0800</pubDate>
+      <itunes:duration>0:04:56</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Biochemistry 29 · Transcription: Who turns a gene on?</title>
+      <description>Direction, footprints, operons and splicing.</description>
+      <itunes:summary>Direction, footprints, operons and splicing.</itunes:summary>
+      <enclosure url="https://rebikeglobal.github.io/audio-t57byj/study/episodes/biochem-life-ch29-en.mp3" length="2125100" type="audio/mpeg"/>
+      <guid isPermaLink="false">491aaf55-3849-4525-a97a-6db530c48b18</guid>
+      <pubDate>Sun, 20 Dec 2026 09:02:24 +0800</pubDate>
+      <itunes:duration>0:04:26</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>生化期中三 5｜考前串聯：三把鑰匙走一遍考古題</title>
       <description>把三章串成一條線，照考古題型走一遍，最後十題快問快答。</description>
       <itunes:summary>把三章串成一條線，照考古題型走一遍，最後十題快問快答。</itunes:summary>

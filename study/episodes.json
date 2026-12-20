@@ -397,5 +397,47 @@
     "description": "把三章串成一條線，照考古題型走一遍，最後十題快問快答。",
     "date": "2026-12-14T14:01:30+08:00",
     "guid": "aabe6ec7-28a1-4db9-bb59-7b6255f2f3fa"
+  },
+  {
+    "file": "biochem-life-ch29-en.mp3",
+    "title": "Biochemistry 29 · Transcription: Who turns a gene on?",
+    "description": "Direction, footprints, operons and splicing.",
+    "date": "2026-12-20T09:02:24+08:00",
+    "guid": "491aaf55-3849-4525-a97a-6db530c48b18"
+  },
+  {
+    "file": "biochem-life-ch29-zh.mp3",
+    "title": "生化 Ch. 29｜轉錄：誰讓基因開口？",
+    "description": "方向、足跡法、操縱組與剪接。",
+    "date": "2026-12-20T09:02:29+08:00",
+    "guid": "e72c9807-cf09-4fc9-95b1-e32b15e46689"
+  },
+  {
+    "file": "biochem-life-ch30-en.mp3",
+    "title": "Biochemistry 30 · Translation: Right address, wrong cargo?",
+    "description": "From charging and wobble to ribosome movement.",
+    "date": "2026-12-20T09:02:34+08:00",
+    "guid": "37e3c593-88bc-4906-bd4f-36ffe45f6da1"
+  },
+  {
+    "file": "biochem-life-ch30-zh.mp3",
+    "title": "生化 Ch. 30｜轉譯：地址對了，貨物也對嗎？",
+    "description": "從裝載與擺動配對到核糖體移位。",
+    "date": "2026-12-20T09:02:39+08:00",
+    "guid": "9b239d4d-a1ba-4aa1-b9b7-35c6c593e47d"
+  },
+  {
+    "file": "biochem-life-ch31-en.mp3",
+    "title": "Biochemistry 31 · Protein life: folding, transport and disposal",
+    "description": "From chaperones to membrane transport and degradation.",
+    "date": "2026-12-20T09:02:44+08:00",
+    "guid": "79867c7a-1506-4865-8cd5-c0a85c4e7999"
+  },
+  {
+    "file": "biochem-life-ch31-zh.mp3",
+    "title": "生化 Ch. 31｜蛋白質的一生：折疊、運送與回收",
+    "description": "從伴護蛋白到膜運送與降解。",
+    "date": "2026-12-20T09:02:49+08:00",
+    "guid": "0976334d-309f-4344-9038-94b31e48fa0a"
   }
 ]
