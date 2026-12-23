@@ -439,5 +439,40 @@
     "description": "從伴護蛋白到膜運送與降解。",
     "date": "2026-12-20T09:02:49+08:00",
     "guid": "0976334d-309f-4344-9038-94b31e48fa0a"
+  },
+  {
+    "file": "biochem-lab-01-salting-out-and-bradford.mp3",
+    "title": "生化實驗 1｜看不見的蛋白質，怎麼分、怎麼量",
+    "description": "鹽析、Biuret 與 Bradford 定量：每一步為什麼這樣做，以及標準曲線和空白的邏輯。附三題自測。",
+    "date": "2026-12-23T10:44:36+08:00",
+    "guid": "f1c3f58d-05a4-493f-b84c-e961bf29530e"
+  },
+  {
+    "file": "biochem-lab-02-western-blot.mp3",
+    "title": "生化實驗 2｜從幾千種蛋白質裡，認出一種",
+    "description": "從細胞裂解、SDS-PAGE、轉膜到抗體偵測，用一條邏輯串起 Western blot。附三題自測。",
+    "date": "2026-12-23T10:45:36+08:00",
+    "guid": "46dd6e23-7d0a-497c-99b4-3eeda3fe2f54"
+  },
+  {
+    "file": "biochem-lab-03-purification-and-specific-activity.mp3",
+    "title": "生化實驗 3｜把酵素撈出來，再證明它變純了",
+    "description": "兩段硫酸銨沉澱、透析、活性計算與比活性，拆解公式裡每個數字的來歷。附三題自測。",
+    "date": "2026-12-23T10:46:36+08:00",
+    "guid": "60497974-50af-439c-83a4-3cc05416b4d0"
+  },
+  {
+    "file": "biochem-lab-04-enzyme-kinetics.mp3",
+    "title": "生化實驗 4｜一次只改一個條件，看酵素怎麼變快變慢",
+    "description": "作用曲線與初速、鎂離子、Km 與 Vmax、產物抑制，以及兩種容易搞混的平台。附三題自測。",
+    "date": "2026-12-23T10:47:36+08:00",
+    "guid": "37263e40-ab46-4585-9808-81a9ca978b60"
+  },
+  {
+    "file": "biochem-lab-05-sugar-fat-and-review.mp3",
+    "title": "生化實驗 5｜糖和油，再把五集串成一條線",
+    "description": "還原糖、蔗糖水解與碘值回滴，最後用四個想法串起全系列，加上十題快問快答。",
+    "date": "2026-12-23T10:48:36+08:00",
+    "guid": "ea334023-ca43-43cb-b698-9fce4a8052a3"
   }
 ]
