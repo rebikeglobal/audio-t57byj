@@ -481,5 +481,75 @@
     "description": "每題唸完停三秒，再聽答案。涵蓋鹽析與蛋白質定量、Western blot、酵素純化與動力學、還原糖、碘值，最後是跨實驗比較題。",
     "date": "2026-12-23T16:23:07+08:00",
     "guid": "7f9024e0-0464-4aa3-9efa-985790207752"
+  },
+  {
+    "file": "biochem-final-01-map.mp3",
+    "title": "生化總複習 1｜一張地圖：一個基因怎麼變成會工作的蛋白質",
+    "description": "用三個問題走完七關：誰認出誰、能量用在哪、怎麼調控。先聽這集，後面每集都是放大其中一段。",
+    "date": "2027-01-01T22:57:55+08:00",
+    "guid": "f8114836-9bfc-416d-a39e-8e1ef0ea922f"
+  },
+  {
+    "file": "biochem-final-02-bacterial-transcription.mp3",
+    "title": "生化總複習 2｜Ch. 29 上：細菌怎麼開始抄、怎麼停、怎麼開關",
+    "description": "轉錄方向、sigma、兩種終止、lac operon 四種糖條件、trp operon 與 attenuation、足跡法。附自測。",
+    "date": "2027-01-01T22:58:55+08:00",
+    "guid": "240c6b3d-0956-4a42-a17e-6c756a338ae0"
+  },
+  {
+    "file": "biochem-final-03-eukaryotic-transcription.mp3",
+    "title": "生化總複習 3｜Ch. 29 下：打開 chromatin、剪接、miRNA",
+    "description": "HAT 與 HDAC、TFIID 與 TFIIH、enhancer、CREB、DNA 結合蛋白、三種 RNA 加工、miRNA 與 siRNA。附自測。",
+    "date": "2027-01-01T22:59:55+08:00",
+    "guid": "efb02f6c-3999-44e8-8350-7dd1846373cf"
+  },
+  {
+    "file": "biochem-final-04-translation.mp3",
+    "title": "生化總複習 4｜Ch. 30：ribosome 怎麼把三個字母變成一個胺基酸",
+    "description": "裝貨與 coupling、wobble、找 AUG 的兩種方法、三個延長因子、GTP 是開關、終止。附自測。",
+    "date": "2027-01-01T23:00:55+08:00",
+    "guid": "33ad9fb1-c683-4a89-9b33-e5ad3cdeeed7"
+  },
+  {
+    "file": "biochem-final-05-protein-life.mp3",
+    "title": "生化總複習 5｜Ch. 31：摺疊、運送、丟掉",
+    "description": "Hsp70 與 GroEL 的循環、分泌蛋白進 ER、ubiquitin 與 proteasome、autophagy。附自測。",
+    "date": "2027-01-01T23:01:55+08:00",
+    "guid": "82041941-a186-45b7-b098-e68b9805b425"
+  },
+  {
+    "file": "biochem-final-06-mcq-a.mp3",
+    "title": "生化總複習 6｜選擇題上：Ch. 29，14 題",
+    "description": "英文題目、中文大意，停六秒再聽答案，每個選項都說明。",
+    "date": "2027-01-01T23:02:55+08:00",
+    "guid": "c0d9c156-bd90-429f-88da-7266f5b7cd24"
+  },
+  {
+    "file": "biochem-final-07-mcq-b.mp3",
+    "title": "生化總複習 7｜選擇題下：Ch. 30 和 31，22 題",
+    "description": "英文題目、中文大意，停六秒再聽答案，每個選項都說明。",
+    "date": "2027-01-01T23:03:55+08:00",
+    "guid": "de40609c-f3a1-4be7-afab-806f6522b804"
+  },
+  {
+    "file": "biochem-final-08-written-a.mp3",
+    "title": "生化總複習 8｜手寫題上：Ch. 29，6 題",
+    "description": "先聽英文題目，停十二秒列重點，再聽一句英文、一句中文的答案，最後換你講一次。",
+    "date": "2027-01-01T23:04:55+08:00",
+    "guid": "375e3c90-0590-467b-9d83-88fa4ddf7c4f"
+  },
+  {
+    "file": "biochem-final-09-written-b.mp3",
+    "title": "生化總複習 9｜手寫題下：Ch. 30 和 31，8 題",
+    "description": "裝貨、wobble、找 AUG、延長因子與 GTP、Hsp70 與 GroEL、進 ER、proteasome、autophagy。",
+    "date": "2027-01-01T23:05:55+08:00",
+    "guid": "43a15b2a-e94b-42e8-856e-83a24e450253"
+  },
+  {
+    "file": "biochem-final-10-terms.mp3",
+    "title": "生化總複習 10｜英文名詞填充，62 個",
+    "description": "聽中文意思，停四秒，說出英文名詞，再聽兩次答案。",
+    "date": "2027-01-01T23:06:55+08:00",
+    "guid": "e2fb4ed1-d66a-4815-be2b-6927a49ce1d9"
   }
 ]
