@@ -14,6 +14,116 @@
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>生化總複習 10｜英文名詞填充，62 個</title>
+      <description>聽中文意思，停四秒，說出英文名詞，再聽兩次答案。</description>
+      <itunes:summary>聽中文意思，停四秒，說出英文名詞，再聽兩次答案。</itunes:summary>
+      <enclosure url="https://rebikeglobal.github.io/audio-t57byj/study/episodes/biochem-final-10-terms.mp3" length="5528729" type="audio/mpeg"/>
+      <guid isPermaLink="false">e2fb4ed1-d66a-4815-be2b-6927a49ce1d9</guid>
+      <pubDate>Fri, 01 Jan 2027 23:06:55 +0800</pubDate>
+      <itunes:duration>0:11:31</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>生化總複習 9｜手寫題下：Ch. 30 和 31，8 題</title>
+      <description>裝貨、wobble、找 AUG、延長因子與 GTP、Hsp70 與 GroEL、進 ER、proteasome、autophagy。</description>
+      <itunes:summary>裝貨、wobble、找 AUG、延長因子與 GTP、Hsp70 與 GroEL、進 ER、proteasome、autophagy。</itunes:summary>
+      <enclosure url="https://rebikeglobal.github.io/audio-t57byj/study/episodes/biochem-final-09-written-b.mp3" length="7558177" type="audio/mpeg"/>
+      <guid isPermaLink="false">43a15b2a-e94b-42e8-856e-83a24e450253</guid>
+      <pubDate>Fri, 01 Jan 2027 23:05:55 +0800</pubDate>
+      <itunes:duration>0:15:44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>生化總複習 8｜手寫題上：Ch. 29，6 題</title>
+      <description>先聽英文題目，停十二秒列重點，再聽一句英文、一句中文的答案，最後換你講一次。</description>
+      <itunes:summary>先聽英文題目，停十二秒列重點，再聽一句英文、一句中文的答案，最後換你講一次。</itunes:summary>
+      <enclosure url="https://rebikeglobal.github.io/audio-t57byj/study/episodes/biochem-final-08-written-a.mp3" length="5717274" type="audio/mpeg"/>
+      <guid isPermaLink="false">375e3c90-0590-467b-9d83-88fa4ddf7c4f</guid>
+      <pubDate>Fri, 01 Jan 2027 23:04:55 +0800</pubDate>
+      <itunes:duration>0:11:54</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>生化總複習 7｜選擇題下：Ch. 30 和 31，22 題</title>
+      <description>英文題目、中文大意，停六秒再聽答案，每個選項都說明。</description>
+      <itunes:summary>英文題目、中文大意，停六秒再聽答案，每個選項都說明。</itunes:summary>
+      <enclosure url="https://rebikeglobal.github.io/audio-t57byj/study/episodes/biochem-final-07-mcq-b.mp3" length="8978791" type="audio/mpeg"/>
+      <guid isPermaLink="false">de40609c-f3a1-4be7-afab-806f6522b804</guid>
+      <pubDate>Fri, 01 Jan 2027 23:03:55 +0800</pubDate>
+      <itunes:duration>0:18:42</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>生化總複習 6｜選擇題上：Ch. 29，14 題</title>
+      <description>英文題目、中文大意，停六秒再聽答案，每個選項都說明。</description>
+      <itunes:summary>英文題目、中文大意，停六秒再聽答案，每個選項都說明。</itunes:summary>
+      <enclosure url="https://rebikeglobal.github.io/audio-t57byj/study/episodes/biochem-final-06-mcq-a.mp3" length="6285597" type="audio/mpeg"/>
+      <guid isPermaLink="false">c0d9c156-bd90-429f-88da-7266f5b7cd24</guid>
+      <pubDate>Fri, 01 Jan 2027 23:02:55 +0800</pubDate>
+      <itunes:duration>0:13:05</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>生化總複習 5｜Ch. 31：摺疊、運送、丟掉</title>
+      <description>Hsp70 與 GroEL 的循環、分泌蛋白進 ER、ubiquitin 與 proteasome、autophagy。附自測。</description>
+      <itunes:summary>Hsp70 與 GroEL 的循環、分泌蛋白進 ER、ubiquitin 與 proteasome、autophagy。附自測。</itunes:summary>
+      <enclosure url="https://rebikeglobal.github.io/audio-t57byj/study/episodes/biochem-final-05-protein-life.mp3" length="4684501" type="audio/mpeg"/>
+      <guid isPermaLink="false">82041941-a186-45b7-b098-e68b9805b425</guid>
+      <pubDate>Fri, 01 Jan 2027 23:01:55 +0800</pubDate>
+      <itunes:duration>0:09:45</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>生化總複習 4｜Ch. 30：ribosome 怎麼把三個字母變成一個胺基酸</title>
+      <description>裝貨與 coupling、wobble、找 AUG 的兩種方法、三個延長因子、GTP 是開關、終止。附自測。</description>
+      <itunes:summary>裝貨與 coupling、wobble、找 AUG 的兩種方法、三個延長因子、GTP 是開關、終止。附自測。</itunes:summary>
+      <enclosure url="https://rebikeglobal.github.io/audio-t57byj/study/episodes/biochem-final-04-translation.mp3" length="4943892" type="audio/mpeg"/>
+      <guid isPermaLink="false">33ad9fb1-c683-4a89-9b33-e5ad3cdeeed7</guid>
+      <pubDate>Fri, 01 Jan 2027 23:00:55 +0800</pubDate>
+      <itunes:duration>0:10:17</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>生化總複習 3｜Ch. 29 下：打開 chromatin、剪接、miRNA</title>
+      <description>HAT 與 HDAC、TFIID 與 TFIIH、enhancer、CREB、DNA 結合蛋白、三種 RNA 加工、miRNA 與 siRNA。附自測。</description>
+      <itunes:summary>HAT 與 HDAC、TFIID 與 TFIIH、enhancer、CREB、DNA 結合蛋白、三種 RNA 加工、miRNA 與 siRNA。附自測。</itunes:summary>
+      <enclosure url="https://rebikeglobal.github.io/audio-t57byj/study/episodes/biochem-final-03-eukaryotic-transcription.mp3" length="4834657" type="audio/mpeg"/>
+      <guid isPermaLink="false">efb02f6c-3999-44e8-8350-7dd1846373cf</guid>
+      <pubDate>Fri, 01 Jan 2027 22:59:55 +0800</pubDate>
+      <itunes:duration>0:10:04</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>生化總複習 2｜Ch. 29 上：細菌怎麼開始抄、怎麼停、怎麼開關</title>
+      <description>轉錄方向、sigma、兩種終止、lac operon 四種糖條件、trp operon 與 attenuation、足跡法。附自測。</description>
+      <itunes:summary>轉錄方向、sigma、兩種終止、lac operon 四種糖條件、trp operon 與 attenuation、足跡法。附自測。</itunes:summary>
+      <enclosure url="https://rebikeglobal.github.io/audio-t57byj/study/episodes/biochem-final-02-bacterial-transcription.mp3" length="4999392" type="audio/mpeg"/>
+      <guid isPermaLink="false">240c6b3d-0956-4a42-a17e-6c756a338ae0</guid>
+      <pubDate>Fri, 01 Jan 2027 22:58:55 +0800</pubDate>
+      <itunes:duration>0:10:24</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>生化總複習 1｜一張地圖：一個基因怎麼變成會工作的蛋白質</title>
+      <description>用三個問題走完七關：誰認出誰、能量用在哪、怎麼調控。先聽這集，後面每集都是放大其中一段。</description>
+      <itunes:summary>用三個問題走完七關：誰認出誰、能量用在哪、怎麼調控。先聽這集，後面每集都是放大其中一段。</itunes:summary>
+      <enclosure url="https://rebikeglobal.github.io/audio-t57byj/study/episodes/biochem-final-01-map.mp3" length="3756556" type="audio/mpeg"/>
+      <guid isPermaLink="false">f8114836-9bfc-416d-a39e-8e1ef0ea922f</guid>
+      <pubDate>Fri, 01 Jan 2027 22:57:55 +0800</pubDate>
+      <itunes:duration>0:07:49</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>生化實驗快問快答｜198 題，停三秒再聽答案</title>
       <description>每題唸完停三秒，再聽答案。涵蓋鹽析與蛋白質定量、Western blot、酵素純化與動力學、還原糖、碘值，最後是跨實驗比較題。</description>
       <itunes:summary>每題唸完停三秒，再聽答案。涵蓋鹽析與蛋白質定量、Western blot、酵素純化與動力學、還原糖、碘值，最後是跨實驗比較題。</itunes:summary>
